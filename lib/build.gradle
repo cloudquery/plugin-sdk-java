@@ -27,9 +27,9 @@ dependencies {
 
     // This dependency is used internally, and not exposed to consumers on their own compile classpath.
     implementation 'org.jooq:joou:0.9.6'
-    implementation 'com.google.guava:guava:33.7.2-jre'
+    implementation 'com.google.guava:guava:33.8.0-jre'
     implementation 'info.picocli:picocli:4.7.7'
-    implementation 'com.google.guava:guava:33.7.2-jre'
+    implementation 'com.google.guava:guava:33.8.0-jre'
     implementation 'io.grpc:grpc-protobuf:1.85.1'
     implementation 'io.grpc:grpc-stub:1.85.1'
     implementation 'io.grpc:grpc-services:1.85.1'
