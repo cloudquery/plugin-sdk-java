@@ -35,7 +35,7 @@ dependencies {
     implementation 'io.grpc:grpc-services:1.85.1'
     implementation 'io.cloudquery:plugin-pb-java:0.0.46'
     implementation 'org.apache.arrow:arrow-memory-core:20.0.0'
-    implementation 'org.apache.arrow:arrow-vector:19.0.0'
+    implementation 'org.apache.arrow:arrow-vector:20.0.0'
     implementation 'commons-io:commons-io:2.22.0'
 
     implementation "com.fasterxml.jackson.core:jackson-core:2.23.0"
