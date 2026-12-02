@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.52](https://github.com/cloudquery/plugin-sdk-java/compare/v0.0.51...v0.0.52) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency com.google.guava:guava to v33.8.0-jre ([#509](https://github.com/cloudquery/plugin-sdk-java/issues/509)) ([76abe6e](https://github.com/cloudquery/plugin-sdk-java/commit/76abe6e9c9d309d80a5280415978f1d13edb7bbd))
+* **deps:** Update dependency org.apache.arrow:arrow-vector to v20 ([#515](https://github.com/cloudquery/plugin-sdk-java/issues/515)) ([9c9b1aa](https://github.com/cloudquery/plugin-sdk-java/commit/9c9b1aa432ba8decb2a7fa2ff08c53dfe282e964))
+* **deps:** Update Gradle to v9.9.2 ([#510](https://github.com/cloudquery/plugin-sdk-java/issues/510)) ([0160f2e](https://github.com/cloudquery/plugin-sdk-java/commit/0160f2eace862f993fca87e43350d5822c6e5517))
+* **deps:** Update jackson monorepo ([#511](https://github.com/cloudquery/plugin-sdk-java/issues/511)) ([8cd663f](https://github.com/cloudquery/plugin-sdk-java/commit/8cd663fe3ef22250ba4bd562dea9f37e0547297c))
+* **deps:** Update plugin com.diffplug.spotless to v8.12.0 ([#512](https://github.com/cloudquery/plugin-sdk-java/issues/512)) ([2ae64fa](https://github.com/cloudquery/plugin-sdk-java/commit/2ae64fa315a9c2fcb4dcc6214da6fb918918cf34))
+* **deps:** Update plugin io.freefair.lombok to v9.8.3 ([#508](https://github.com/cloudquery/plugin-sdk-java/issues/508)) ([9e8e263](https://github.com/cloudquery/plugin-sdk-java/commit/9e8e263311a044b5acfdee46b9c04166fcd77dac))
+
 ## [0.0.51](https://github.com/cloudquery/plugin-sdk-java/compare/v0.0.50...v0.0.51) (2026-10-29)
 
 
