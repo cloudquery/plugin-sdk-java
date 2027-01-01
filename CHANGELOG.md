@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.0.52](https://github.com/cloudquery/plugin-sdk-java/compare/v0.0.51...v0.0.52) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency com.fasterxml.jackson.core:jackson-core to v2.23.1 ([#518](https://github.com/cloudquery/plugin-sdk-java/issues/518)) ([f18576c](https://github.com/cloudquery/plugin-sdk-java/commit/f18576cca9ccded260d5f6eea462258d5ef9ff40))
+* **deps:** Update dependency com.google.guava:guava to v33.8.0-jre ([#509](https://github.com/cloudquery/plugin-sdk-java/issues/509)) ([76abe6e](https://github.com/cloudquery/plugin-sdk-java/commit/76abe6e9c9d309d80a5280415978f1d13edb7bbd))
+* **deps:** Update dependency org.apache.arrow:arrow-memory-core to v20 ([#513](https://github.com/cloudquery/plugin-sdk-java/issues/513)) ([a94e639](https://github.com/cloudquery/plugin-sdk-java/commit/a94e639436c9049256f5a7cd8c1727dc601e1cf5))
+* **deps:** Update dependency org.apache.arrow:arrow-memory-netty to v20 ([#514](https://github.com/cloudquery/plugin-sdk-java/issues/514)) ([6176ff8](https://github.com/cloudquery/plugin-sdk-java/commit/6176ff8dbfb9464980a1faa588fca49066b2a520))
+* **deps:** Update dependency org.apache.arrow:arrow-vector to v20 ([#515](https://github.com/cloudquery/plugin-sdk-java/issues/515)) ([9c9b1aa](https://github.com/cloudquery/plugin-sdk-java/commit/9c9b1aa432ba8decb2a7fa2ff08c53dfe282e964))
+* **deps:** Update dependency org.mockito:mockito-core to v5.25.0 ([#520](https://github.com/cloudquery/plugin-sdk-java/issues/520)) ([a0347a8](https://github.com/cloudquery/plugin-sdk-java/commit/a0347a8dc502ec8190ae39c0dfecb678d42261f4))
+* **deps:** Update dependency org.mockito:mockito-junit-jupiter to v5.25.0 ([#521](https://github.com/cloudquery/plugin-sdk-java/issues/521)) ([dc75aca](https://github.com/cloudquery/plugin-sdk-java/commit/dc75acaaed70b7d4efb96a7b1560358249a9c536))
+* **deps:** Update Gradle to v9.9.2 ([#510](https://github.com/cloudquery/plugin-sdk-java/issues/510)) ([0160f2e](https://github.com/cloudquery/plugin-sdk-java/commit/0160f2eace862f993fca87e43350d5822c6e5517))
+* **deps:** Update Gradle to v9.9.4 ([#519](https://github.com/cloudquery/plugin-sdk-java/issues/519)) ([4b9c6cf](https://github.com/cloudquery/plugin-sdk-java/commit/4b9c6cf70a993b405e1fd5003b2ad0083887a6d8))
+* **deps:** Update grpc-java monorepo to v1.86.0 ([#522](https://github.com/cloudquery/plugin-sdk-java/issues/522)) ([7c79322](https://github.com/cloudquery/plugin-sdk-java/commit/7c793220e9cc342c4d561bd2c84f1f2270e61d2f))
+* **deps:** Update jackson monorepo ([#511](https://github.com/cloudquery/plugin-sdk-java/issues/511)) ([8cd663f](https://github.com/cloudquery/plugin-sdk-java/commit/8cd663fe3ef22250ba4bd562dea9f37e0547297c))
+* **deps:** Update plugin com.diffplug.spotless to v8.12.0 ([#512](https://github.com/cloudquery/plugin-sdk-java/issues/512)) ([2ae64fa](https://github.com/cloudquery/plugin-sdk-java/commit/2ae64fa315a9c2fcb4dcc6214da6fb918918cf34))
+* **deps:** Update plugin io.freefair.lombok to v9.8.3 ([#508](https://github.com/cloudquery/plugin-sdk-java/issues/508)) ([9e8e263](https://github.com/cloudquery/plugin-sdk-java/commit/9e8e263311a044b5acfdee46b9c04166fcd77dac))
+
 ## [0.0.51](https://github.com/cloudquery/plugin-sdk-java/compare/v0.0.50...v0.0.51) (2026-10-29)
 
 
